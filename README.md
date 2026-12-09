@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <sub><b>Maple Days</b> · 《打脸日常》整合包 · Minecraft 1.12.2</sub>
+  <sub><b>Maple Days</b> · 《打脸日常》整合包 Mod · Minecraft 1.12.2</sub>
 </p>
 
 # Katana
