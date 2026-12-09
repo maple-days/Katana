@@ -1,0 +1,12 @@
+item.katana.wood_katana.name=木刀
+item.katana.stone_katana.name=石刀
+item.katana.iron_katana.name=鉄刀
+item.katana.gold_katana.name=金刀
+item.katana.diamond_katana.name=ダイヤモンド刀
+
+# SlashBlade 包鞘联动：露台系列
+item.wrap.katana.wood_katana.name=「撃柝」露台
+item.wrap.katana.stone_katana.name=「鋭巌」露台
+item.wrap.katana.iron_katana.name=利刀「鉄」露台
+item.wrap.katana.gold_katana.name=宝刀「山吹」露台
+item.wrap.katana.diamond_katana.name=名刀「金剛」露台

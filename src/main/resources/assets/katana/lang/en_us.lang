@@ -1,0 +1,12 @@
+item.katana.wood_katana.name=Wooden Katana
+item.katana.stone_katana.name=Stone Katana
+item.katana.iron_katana.name=Iron Katana
+item.katana.gold_katana.name=Golden Katana
+item.katana.diamond_katana.name=Diamond Katana
+
+# SlashBlade 包鞘联动：露台系列
+item.wrap.katana.wood_katana.name=Gekitaku Rodai
+item.wrap.katana.stone_katana.name=Eigan Rodai
+item.wrap.katana.iron_katana.name=Ritou Tetsu Rodai
+item.wrap.katana.gold_katana.name=Houtou Yamabuki Rodai
+item.wrap.katana.diamond_katana.name=Meitou Kongou Rodai

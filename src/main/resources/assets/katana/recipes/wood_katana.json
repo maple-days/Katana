@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "  X",
+        " X ",
+        "S  "
+    ],
+    "key": {
+        "X": { "type": "forge:ore_dict", "ore": "plankWood" },
+        "S": { "item": "minecraft:stick" }
+    },
+    "result": {
+        "item": "katana:wood_katana",
+        "count": 1
+    }
+}
